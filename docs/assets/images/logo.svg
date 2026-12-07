@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <linearGradient id="dtLogoGrad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="28" height="28" rx="8" fill="url(#dtLogoGrad)"/>
+  <path d="M9.5 12.2H20.5M20.5 12.2L17 8.7M20.5 12.2L17 15.7" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22.5 19.8H11.5M11.5 19.8L15 16.3M11.5 19.8L15 23.3" stroke="#CFFAFE" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

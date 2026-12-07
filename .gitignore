@@ -1,0 +1,9 @@
+.venv/
+site/
+__pycache__/
+*.pyc
+.impeccable/
+.DS_Store
+Thumbs.db
+scripts/build_content.py
+scripts/audit_sanitization.py

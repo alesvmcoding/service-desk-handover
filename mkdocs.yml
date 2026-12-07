@@ -1,0 +1,147 @@
+site_name: Central de Serviços | Base Operacional
+site_description: Documentação operacional de Service Desk com 48 POPs, Catálogo de Serviços v5.0 e trilha de capacitação no OTRS/Ligero.
+site_author: Alex Sandro
+site_url: https://alesvmcoding.github.io/service-desk-handover/
+repo_url: https://github.com/alesvmcoding/service-desk-handover
+repo_name: alesvmcoding/service-desk-handover
+use_directory_urls: false
+
+theme:
+  name: material
+  language: pt-BR
+  logo: assets/images/logo.svg
+  favicon: assets/images/favicon.svg
+  font: false
+  palette:
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Alternar para tema claro
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Alternar para tema escuro
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra_css:
+  - assets/stylesheets/extra.css
+  - https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap
+
+extra_javascript:
+  - assets/javascripts/onboarding-track.js
+  - assets/javascripts/catalogo.js
+  - assets/javascripts/workshop-quiz.js
+
+extra:
+  generator: false
+
+copyright: "Central de Serviços · Estruturado por Alex Sandro (edição sanitizada para portfólio)"
+
+nav:
+  - Início: index.md
+  - Guia & Onboarding:
+      - Guia de Passagem de Bastão: guia-e-manual/guia-passagem-bastao.md
+      - Trilha de Integração (6 Etapas): guia-e-manual/trilha-onboarding.md
+      - Manual Consolidado: guia-e-manual/manual-central-servicos.md
+  - Procedimentos:
+      - procedimentos/index.md
+      - Gestão de Chamados (14):
+          - procedimentos/01-gestao-de-chamados/pop001-acesso-ao-otrs-e-visualizacao-das-filas.md
+          - procedimentos/01-gestao-de-chamados/pop002-classificacao-de-chamados-por-servico-e-tipo.md
+          - procedimentos/01-gestao-de-chamados/pop003-bloqueio-de-chamados-e-propriedade.md
+          - procedimentos/01-gestao-de-chamados/pop004-registro-de-notas-internas-no-chamado.md
+          - procedimentos/01-gestao-de-chamados/pop005-divisao-de-chamados-para-filas-executoras.md
+          - procedimentos/01-gestao-de-chamados/pop006-encaminhamento-para-o-suporte-de-nivel-2.md
+          - procedimentos/01-gestao-de-chamados/pop007-monitoramento-de-chamados-filhos-e-retorno-ao-usuario.md
+          - procedimentos/01-gestao-de-chamados/pop008-movimentacao-de-chamados-entre-filas.md
+          - procedimentos/01-gestao-de-chamados/pop009-estados-do-chamado-e-regras-de-encerramento.md
+          - procedimentos/01-gestao-de-chamados/pop010-pendencia-de-usuario-e-integracao-de-cobrancas.md
+          - procedimentos/01-gestao-de-chamados/pop011-encerramento-de-chamados-no-nivel-1.md
+          - procedimentos/01-gestao-de-chamados/pop012-encerramento-de-chamados-no-nivel-2-e-filas-executoras.md
+          - procedimentos/01-gestao-de-chamados/pop013-validacao-de-solucao-parcial-e-de-contorno.md
+          - procedimentos/01-gestao-de-chamados/pop014-atendimento-durante-instabilidade-de-infraestrutura.md
+      - Identidades e Acessos (10):
+          - procedimentos/02-identidades-e-acessos/pop015-protecao-e-comunicacao-de-credenciais.md
+          - procedimentos/02-identidades-e-acessos/pop020-redefinicao-de-senha-do-crm.md
+          - procedimentos/02-identidades-e-acessos/pop021-redefinicao-de-senha-do-sso-corporativo.md
+          - procedimentos/02-identidades-e-acessos/pop022-redefinicao-de-autenticador-do-sso.md
+          - procedimentos/02-identidades-e-acessos/pop023-concessao-de-e-mail-para-colaboradores.md
+          - procedimentos/02-identidades-e-acessos/pop024-concessao-de-e-mail-para-terceiros.md
+          - procedimentos/02-identidades-e-acessos/pop025-tratamento-de-tarefas-de-provisionamento-no-horacius.md
+          - procedimentos/02-identidades-e-acessos/pop026-tratamento-de-tarefas-de-revogacao-no-horacius.md
+          - procedimentos/02-identidades-e-acessos/pop027-bloqueio-e-validacao-de-usuarios-desligados.md
+          - procedimentos/02-identidades-e-acessos/pop029-criacao-de-usuario-no-dcsh.md
+      - Microsoft e Compliance (7):
+          - procedimentos/03-microsoft-e-compliance/pop016-inclusao-de-usuario-em-caixa-compartilhada.md
+          - procedimentos/03-microsoft-e-compliance/pop017-bloqueio-de-entrada-no-microsoft-365.md
+          - procedimentos/03-microsoft-e-compliance/pop018-redefinicao-de-senha-de-e-mail-corporativo.md
+          - procedimentos/03-microsoft-e-compliance/pop019-redefinicao-de-autenticacao-multifator-do-e-mail.md
+          - procedimentos/03-microsoft-e-compliance/pop039-recebimento-de-documentos-por-teams-e-click-compliance.md
+          - procedimentos/03-microsoft-e-compliance/pop040-solicitacoes-de-acesso-ao-conteudo-de-e-mail.md
+          - procedimentos/03-microsoft-e-compliance/pop041-solicitacao-de-redirecionamento-de-e-mails.md
+      - Fluig e Oracle (4):
+          - procedimentos/04-fluig-e-oracle/pop028-tratamento-e-finalizacao-de-solicitacoes-fluig.md
+          - procedimentos/04-fluig-e-oracle/pop030-solicitacao-de-acesso-ao-epm.md
+          - procedimentos/04-fluig-e-oracle/pop031-triagem-inicial-de-solicitacoes-oracle.md
+          - procedimentos/04-fluig-e-oracle/pop049-entrada-de-novo-colaborador-e-integracao-com-rh.md
+      - Data Science e BI (7):
+          - procedimentos/05-data-science/pop032-triagem-e-encaminhamento-de-demandas-data-science.md
+          - procedimentos/05-data-science/pop033-correcoes-e-melhorias-de-relatorios-bi.md
+          - procedimentos/05-data-science/pop034-solicitacao-de-acesso-ao-analytics.md
+          - procedimentos/05-data-science/pop035-solicitacao-de-acesso-ao-power-bi.md
+          - procedimentos/05-data-science/pop036-atualizacao-de-visoes-de-bi.md
+          - procedimentos/05-data-science/pop037-solicitacao-de-criacao-de-relatorio.md
+          - procedimentos/05-data-science/pop038-solicitacao-de-extracao-de-dados.md
+      - Sistemas e Infraestrutura (4):
+          - procedimentos/06-sistemas-e-infraestrutura/pop042-atualizacao-de-endereco-e-dados-de-unidade.md
+          - procedimentos/06-sistemas-e-infraestrutura/pop043-cadastro-de-ambientes-e-ativos-no-leankeep.md
+          - procedimentos/06-sistemas-e-infraestrutura/pop044-instalacao-e-conexao-vpn-check-point.md
+          - procedimentos/06-sistemas-e-infraestrutura/pop045-solicitacoes-de-impressora-e-alocacao-dedicada.md
+      - Referências e Treinamento (2):
+          - procedimentos/07-referencias-e-treinamento/pop046-localidade-internacional-e-siglas-de-paises.md
+          - procedimentos/07-referencias-e-treinamento/pop047-treinamento-para-novos-analistas-da-central-de-servicos.md
+      - Modelos de Formulário:
+          - procedimentos/modelos/for001-questionario-acesso-epm.md
+  - Catálogo v5.0:
+      - catalogo/index.md
+      - Ciclo de Vida e Estados: catalogo/ciclo-de-vida-e-estados.md
+      - Governança e Níveis (N1/N2/N3): catalogo/governanca-e-niveis.md
+  - Workshops & Trilhas:
+      - workshops-e-treinamentos/index.md
+      - Introdução ao OTRS/Ligero: workshops-e-treinamentos/introducao-otrs-ligero.md
+      - Workshop OTRS/Ligero (Quiz): workshops-e-treinamentos/workshop-otrs-ligero.md
+      - Trilha de Videoaulas (19): workshops-e-treinamentos/trilha-videoaulas.md
+  - Sobre o Projeto: sobre-o-projeto.md
