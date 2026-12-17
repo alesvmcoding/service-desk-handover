@@ -1,11 +1,5 @@
 # Service Desk Handover | Base Operacional e Passagem de Bastão
 
-![MkDocs Material](https://img.shields.io/badge/MkDocs-Material-526CFE?style=for-the-badge&logo=materialformkdocs&logoColor=white)
-![ITIL](https://img.shields.io/badge/ITIL-Service%20Desk-0A66C2?style=for-the-badge)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
-![Python](https://img.shields.io/badge/Python-Scripts-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![POPs](https://img.shields.io/badge/POPs-48%20Procedimentos-success?style=for-the-badge)
-
 Documentação construída com **MkDocs Material** para consolidar a passagem de bastão de uma Central de Serviços (N1 e N2), reunindo **48 Procedimentos Operacionais Padrão (POPs)**, **Catálogo de Serviços v5.0 pesquisável**, **trilha de onboarding** e **workshops com quiz**.
 
 - **Repositório:** [alesvmcoding/service-desk-handover](https://github.com/alesvmcoding/service-desk-handover)
